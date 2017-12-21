@@ -28,6 +28,7 @@ Here are some ideas for screens:
   * Monthly Revenue (Actuals vs Baseline)
   * Budget Trend Chart (Actuals vs Baseline)
   * Resource Hours (Actuals vs Baseline)
+  * (I think it would be awesome if we could toggle the display between a graph and a table of the backing data -- maybe just show/hide the table below the chart)
 
 * Exporting
   * We should be able to export basic project status and reports as CSV at least
