@@ -20,10 +20,10 @@ Here are some ideas for screens:
     * Baseline EAC
   * Upcoming PTO for Project Members
 
-* Project Resource Plan
+* Project Resource Plan (see [sample report queries](/anshdivu/dmi-budget-tracker/blob/master/Sample_Reports.sql))
   * Shows By Week, how many hours project members are forecasted to work
 
-* Project Reporting
+* Project Reporting (see [sample report queries](/anshdivu/dmi-budget-tracker/blob/master/Sample_Reports.sql))
   * Role/Person breakdown chart to show Billed vs Unbilled revenue
   * Monthly Revenue (Actuals vs Baseline)
   * Budget Trend Chart (Actuals vs Baseline)
